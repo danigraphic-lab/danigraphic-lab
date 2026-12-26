@@ -1,4 +1,4 @@
-# ¡Hola! Soy Dani 👋
+# ¡Hola! Soy Dani 🤓
 
 Editor de vídeo y diseñador gráfico de España 🇪🇸
 
