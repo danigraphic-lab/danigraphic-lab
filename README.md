@@ -1,6 +1,6 @@
 # ¡Hola! Soy Dani 👋
 
-:es: España
+🇪🇸 España
 
 Editor de vídeo y diseñador gráfico. También creo apps y herramientas con IA para trabajar más rápido, y aquí las comparto gratis.
 
