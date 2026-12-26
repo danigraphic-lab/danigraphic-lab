@@ -1,16 +1,16 @@
-## Hi there 👋
+# ¡Hola! Soy Dani 👋
 
-<!--
-**danigraphic-lab/danigraphic-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+:es: España
 
-Here are some ideas to get you started:
+Editor de vídeo y diseñador gráfico. También creo apps y herramientas con IA para trabajar más rápido, y aquí las comparto gratis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Qué vas a encontrar
+- 🧩 Apps hechas con IA
+- 🤖 Skills de Claude
+- 🎨 Presets, plugins y herramientas
+
+### Dónde encontrarme
+- 🌐 [danigraphic.com](https://danigraphic.com)
+- 📸 [Instagram](https://www.instagram.com/danigraphic/)
+- 🎵 [TikTok](https://www.tiktok.com/@danigraphic)
+- ▶️ [YouTube](https://www.youtube.com/@danigraphic_yt)
