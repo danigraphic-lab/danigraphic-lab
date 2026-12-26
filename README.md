@@ -20,4 +20,12 @@ Editor de vídeo y diseñador gráfico de España 🇪🇸
 
 
 
-<p><a href="https://danigraphic.com"><img src="https://danigraphic.com/img/icono.png" alt="danigraphic.com" width="40" height="40"></a> <a href="https://www.instagram.com/danigraphic/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="40" height="40"></a> <a href="https://www.tiktok.com/@danigraphic"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Tik%20Tok.svg" alt="TikTok" width="40" height="40"></a> <a href="https://www.youtube.com/@danigraphic_yt"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" width="40" height="40"></a></p>
+
+
+
+
+
+
+
+
+<p><a target="_blank" rel="noopener" href="https://danigraphic.com"><img src="https://danigraphic.com/img/icono.png" alt="danigraphic.com" width="40" height="40"></a> <a target="_blank" rel="noopener" href="https://www.instagram.com/danigraphic/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="40" height="40"></a> <a target="_blank" rel="noopener" href="https://www.tiktok.com/@danigraphic"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Tik%20Tok.svg" alt="TikTok" width="40" height="40"></a> <a target="_blank" rel="noopener" href="https://www.youtube.com/@danigraphic_yt"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" width="40" height="40"></a></p>
