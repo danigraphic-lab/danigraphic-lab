@@ -1,13 +1,13 @@
 # ¡Hola! Soy Dani 👋
 
-🇪🇸 España
+Editor de vídeo y diseñador gráfico de España 🇪🇸
 
-Editor de vídeo y diseñador gráfico. También creo apps y herramientas con IA para trabajar más rápido, y aquí las comparto gratis.
+**¡Bienvenido a mi GitHub!** Aquí encontrarás las aplicaciones con IA, herramientas, presets y plugins que utilizo para agilizar mi trabajo y que comparto gratis.
 
 ### Qué vas a encontrar
 - 🧩 Apps hechas con IA
 - 🤖 Skills de Claude
-- 🎨 Presets, plugins y herramientas
+- 🎨 Presets, plugins y otras herramientas
 
 ###Mi Web
 - 🌐 [danigraphic.com](https://danigraphic.com)
